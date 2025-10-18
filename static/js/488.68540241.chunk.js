@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkmapa_mental_almacenamiento=self.webpackChunkmapa_mental_almacenamiento||[]).push([[488],{488:(a,e,n)=>{new WeakMap;new Set}}]);
+//# sourceMappingURL=488.68540241.chunk.js.map

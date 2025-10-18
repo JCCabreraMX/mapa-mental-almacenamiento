@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mapa-mental-almacenamiento/static/css/main.9cc1244e.css",
+    "main.js": "/mapa-mental-almacenamiento/static/js/main.52869ada.js",
+    "static/js/488.68540241.chunk.js": "/mapa-mental-almacenamiento/static/js/488.68540241.chunk.js",
+    "index.html": "/mapa-mental-almacenamiento/index.html",
+    "main.9cc1244e.css.map": "/mapa-mental-almacenamiento/static/css/main.9cc1244e.css.map",
+    "main.52869ada.js.map": "/mapa-mental-almacenamiento/static/js/main.52869ada.js.map",
+    "488.68540241.chunk.js.map": "/mapa-mental-almacenamiento/static/js/488.68540241.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9cc1244e.css",
+    "static/js/main.52869ada.js"
+  ]
+}
